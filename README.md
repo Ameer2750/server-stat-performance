@@ -4,8 +4,8 @@ A bash script to analyse basic server performance stats.
 Getting Started
 Clone the repository
 
-git clone https://github.com/AMM48/devops-lab.git
-cd server-performance-stats
+git clone https://github.com/Ameer2750/server-stat-performance.git
+cd server-stat-performance
 Make the script executable
 
 chmod +x server-stats.sh
